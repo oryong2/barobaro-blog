@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>마크다운 변환기 테스트</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    .summary { font-size: 1.25rem; font-weight: 700; }
+    .pass { color: #116329; }
+    .fail { color: #b42318; }
+    pre { background: #f3f4f6; padding: 0.5rem; overflow-x: auto; white-space: pre-wrap; }
+    li { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>마크다운 변환기 테스트</h1>
+  <p id="summary" class="summary">실행 중…</p>
+  <ol id="results"></ol>
+
+  <script type="module" src="markdown.test.js"></script>
+</body>
+</html>

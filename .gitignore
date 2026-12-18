@@ -1,0 +1,20 @@
+# Personal Claude Code settings (keep out of the repo)
+# 개인용 Claude Code 설정 (저장소에 넣지 않음)
+.claude/settings.local.json
+
+# Secrets / 비밀 정보
+.env
+.env.*
+
+# Dependencies (not used, but ignore just in case)
+# 의존성 폴더 (쓰지 않지만 혹시 모를 경우 대비)
+node_modules/
+
+# OS and editor files / 운영체제·편집기 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "2026-12-18-today-i-learned",
+    "title": "오늘 배운 것",
+    "date": "2026-12-18",
+    "tags": ["회고", "HTML", "CSS", "JavaScript"],
+    "description": "Claude Code로 블로그를 만들면서 배운 HTML, CSS, JavaScript의 역할을 정리했습니다."
+  },
+  {
+    "slug": "2026-12-18-hello-world",
+    "title": "블로그를 시작합니다",
+    "date": "2026-12-18",
+    "tags": ["일상", "블로그"],
+    "description": "프레임워크 없이 HTML, CSS, JavaScript만으로 만든 마크다운 블로그의 첫 글입니다."
+  },
+  {
+    "slug": "2026-12-17-markdown-guide",
+    "title": "마크다운 문법 한눈에 보기",
+    "date": "2026-12-17",
+    "tags": ["마크다운", "가이드"],
+    "description": "이 블로그에서 쓸 수 있는 마크다운 문법을 예시와 함께 정리했습니다."
+  }
+]
